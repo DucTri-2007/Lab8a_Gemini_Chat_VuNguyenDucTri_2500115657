@@ -33,7 +33,7 @@ android {
         // Đưa key vào BuildConfig.GEMINI_API_KEY (không hardcode trong mã nguồn)
         buildConfigField("String", "GEMINI_API_KEY", "\"$geminiApiKey\"")
         // Tên model tập trung ở một chỗ; lưu ý key vẫn nằm trong APK bản build trực tiếp
-        buildConfigField("String", "GEMINI_MODEL", "\"gemini-2.5-flash\"")
+        buildConfigField("String", "GEMINI_MODEL", "\"gemini-3.5-flash-lite\"")
     }
 
     buildTypes {

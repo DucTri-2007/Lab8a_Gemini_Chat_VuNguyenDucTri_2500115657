@@ -2,7 +2,7 @@
 
 - **Sinh viên:** Vũ Nguyễn Đức Trí — **MSSV:** 2500115657
 - **Package:** `vn.edu.vlsc.lab8a`
-- **Công nghệ:** Kotlin, ViewBinding, Material 3, RecyclerView (`ListAdapter` + `DiffUtil`), MVVM (`ViewModel`, `StateFlow`), Coroutines (`Dispatchers.IO`, `viewModelScope`), Google Gemini API (`Generative AI SDK for Android` — model `gemini-2.5-flash` miễn phí trên Google AI Studio Free Tier).
+- **Công nghệ:** Kotlin, ViewBinding, Material 3, RecyclerView (`ListAdapter` + `DiffUtil`), MVVM (`ViewModel`, `StateFlow`), Coroutines (`Dispatchers.IO`, `viewModelScope`), Google Gemini API (`Generative AI SDK for Android` — model `gemini-3.5-flash-lite`).
 
 ## Ảnh chụp màn hình
 
